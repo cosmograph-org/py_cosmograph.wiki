@@ -1,7 +1,3 @@
-# 2022-12-29
-
-
-
 # 2022-12-28
 
 ## Should we make a Python library strictly replicates Cosmos functionality, or should we add additional logic to improve the user experience?
